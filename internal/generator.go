@@ -56,9 +56,9 @@ func getNumberOfDaysInMonth(year int, month time.Month) int {
 	case time.February:
 		if isLeapYear(year) {
 			return 29
-		} else {
-			return 28
 		}
+
+		return 28
 	}
 
 	panic(fmt.Sprintf("could not get number of days for month number %d, allowed values are from 1 to 12", month))
