@@ -1,19 +1,62 @@
 # Contributing
 
-First of all, **thank you** for contributing, **you are awesome**!
+Thank you for helping improve **rnokpp**! 💙
 
-Here are a few rules to follow in order to ease code reviews, and discussions before maintainers accept and merge your work.
+Bug reports, feature ideas, documentation fixes and pull requests are all welcome.
+This guide keeps code review quick for everyone.
 
-You MUST run the test suite.
+## Reporting issues
 
-You MUST write (or update) unit tests.
+- Search [existing issues](https://github.com/fre5h/rnokpp/issues) first, so the same problem is not filed twice.
+- Include the Go version (`go version`), the library version, and a minimal code snippet that reproduces the problem.
+- If an RNOKPP value is involved, use a generated one rather than a real person's number.
 
-You SHOULD write documentation.
+## Development setup
 
-Please, write [commit messages that make sense](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html),
-and [rebase your branch](http://git-scm.com/book/en/Git-Branching-Rebasing) before submitting your Pull Request.
+Requirements: **Go 1.20 or newer** and, optionally, [golangci-lint](https://golangci-lint.run/welcome/install/).
 
-One may ask you to [squash your commits](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) too.
-This is used to "clean" your Pull Request before merging it (we don't want commits such as `fix tests`, `fix 2`, `fix 3`, etc.).
+```bash
+git clone https://github.com/<your-username>/rnokpp.git
+cd rnokpp
+git remote add upstream https://github.com/fre5h/rnokpp.git
+go mod download
+```
 
-Thank you!
+## Before you open a pull request
+
+Run the same checks CI runs:
+
+```bash
+go build ./...
+go test -race -cover ./...
+golangci-lint run
+```
+
+Make sure that:
+
+- [ ] all tests pass and the linter reports no issues;
+- [ ] new or changed behaviour is covered by unit tests;
+- [ ] exported identifiers have doc comments, and the `README.md` is updated if the public API changes;
+- [ ] the code is formatted with `gofmt` (or `goimports`).
+
+## Pull request workflow
+
+1. Fork the repository and create a branch from `main`, for example `fix/gender-check` or `feat/new-helper`.
+2. Keep each pull request focused on one change.
+3. Write clear commit messages. [Conventional Commits](https://www.conventionalcommits.org/) are encouraged, for example
+   `feat: add birth date validation` or `fix: handle leading zeros`.
+4. Rebase on the latest `main` before submitting:
+   ```bash
+   git fetch upstream
+   git rebase upstream/main
+   ```
+5. Open the pull request with a short description of **what** changed and **why**, and link related issues
+   (`Closes #123`).
+
+A maintainer may ask you to squash commits so the history stays clean (no `fix tests`, `fix 2`, `fix 3`).
+
+## License
+
+By contributing, you agree that your contributions will be licensed under the project's [LICENSE](../LICENSE).
+
+Thank you! 🇺🇦

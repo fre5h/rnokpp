@@ -7,7 +7,6 @@ Helper functions to work with Ukrainian registration number of the taxpayer's ac
 [![CodeCov](https://img.shields.io/codecov/c/github/fre5h/rnokpp.svg?style=flat-square)](https://codecov.io/github/fre5h/rnokpp)
 [![Go Report Card](https://goreportcard.com/badge/github.com/fre5h/rnokpp?style=flat-square)](https://goreportcard.com/report/github.com/fre5h/rnokpp)
 [![License](https://img.shields.io/github/license/fre5h/rnokpp?style=flat-square)](https://pkg.go.dev/github.com/fre5h/rnokpp)
-[![Gitter](https://img.shields.io/badge/gitter-join%20chat-brightgreen.svg?style=flat-square)](https://gitter.im/fre5h/rnokpp)
 [![GoDoc](https://pkg.go.dev/badge/github.com/fre5h/rnokpp)](https://pkg.go.dev/github.com/fre5h/rnokpp)
 
 ## Demo ⚙️
@@ -84,9 +83,9 @@ func main() {
 ###### bash
 
 ```text
-$ go get "github.com/fre5h/rnokpp"@v1.1.2
-go: downloading github.com/fre5h/rnokpp v1.1.2
-go: added github.com/fre5h/rnokpp v1.1.2
+$ go get "github.com/fre5h/rnokpp"@v1.1.3
+go: downloading github.com/fre5h/rnokpp v1.1.3
+go: added github.com/fre5h/rnokpp v1.1.3
 
 $ go run main.go
 details: valid, male, 01.01.2000
@@ -103,6 +102,4 @@ random rnokpp #1: 2642527503
 random rnokpp #2: 2620337525
 ```
 
-## Contributing 🤝
-
-See [CONTRIBUTING](https://github.com/fre5h/rnokpp/blob/master/.github/CONTRIBUTING.md) file.
+> 🧠 Fully written by humans
