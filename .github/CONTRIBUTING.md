@@ -59,4 +59,4 @@ A maintainer may ask you to squash commits so the history stays clean (no `fix t
 
 By contributing, you agree that your contributions will be licensed under the project's [LICENSE](../LICENSE).
 
-Thank you! 🇺🇦
+Thank you! 💙💛
